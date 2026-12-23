@@ -84,7 +84,3 @@ Inputs are hour, weekday, holiday, month, weather, temperature, humidity.
   Check recent demand even when there is no alert.
 - One city, 2011-2012. Demand grew over time, so retrain on recent local data.
 
-## Screenshots
-![Below cutoff](screenshots/below.png)
-![At or above cutoff](screenshots/above.png)
-![Invalid entry](screenshots/invalid.png)
